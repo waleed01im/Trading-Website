@@ -1,0 +1,61 @@
+#price{
+    font-weight: bold;
+    color: #f87d6c;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.sec1{
+    display: flex;
+    justify-content: space-between;
+    margin: 65px 70px;
+
+}
+.sec1 .sec1-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    margin:  0 20px 0 10px;
+}
+.sec1 .sec1-text h1{
+    text-transform: uppercase;
+    font-size: 230%;
+    line-height: 3rem;
+}
+.sec1-text h1 span{
+    color: #ff4201;
+}
+.sec1-text p{
+    font-size: 130%;
+    line-height: 2rem;
+    color: #646464b9;
+}
+
+.sec1-img img{
+    width: 100%;
+}
+
+
+/*  pricing */
+
+.sec2{
+    margin-top: 100px;
+}
+
+
+/* Questions */
+
+.sec3{
+    margin-top: 100px;
+}
+.sec3 .heading{
+    text-align: center;
+    margin-bottom: 70px;
+}
